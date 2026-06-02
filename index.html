@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Website Nembak Pacar</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <section class="card" aria-live="polite">
+        <h1 class="title">Gimana Not 😳💗</h1>
+
+        <p class="question" id="questionText">
+          apakah kamu mau menjadi pacarku lagi?
+        </p>
+        <div class="actions">
+          <button class="btn btn-yes" id="yesBtn" type="button">YES 💘</button>
+          <button class="btn btn-no" id="noBtn" type="button">NO 😅</button>
+        </div>
+
+        <p class="hint" id="hintText">(Klik NO KALO KAMU MAU MENYESAL 😆)</p>
+      </section>
+
+      <canvas id="fireworks" class="fireworks" aria-hidden="true"></canvas>
+
+      <!-- Foto Modal -->
+      <section class="photo-modal" id="photoModal" aria-hidden="true">
+        <div class="photo-card">
+          <h2 class="photo-title">Buat Foto Bersama Bunga 🌸💗</h2>
+          <p class="photo-subtitle" id="photoSubtitle">
+            Klik tombol di bawah untuk membuat dokumentasi.
+          </p>
+
+          <div class="photo-actions">
+            <button class="btn btn-photo" id="startCameraBtn" type="button">
+              Nyalakan Kamera
+            </button>
+            <button
+              class="btn btn-photo"
+              id="capturePhotoBtn"
+              type="button"
+              disabled
+            >
+              Ambil Foto
+            </button>
+            <button
+              class="btn btn-secondary"
+              id="savePhotoBtn"
+              type="button"
+              disabled
+            >
+              Simpan ke folder gambar
+            </button>
+          </div>
+
+          <div class="photo-preview-wrap" aria-live="polite">
+            <div class="camera-wrap">
+              <video
+                id="cameraVideo"
+                class="camera-video"
+                autoplay
+                playsinline
+                muted
+              ></video>
+              <div class="camera-hint" id="cameraHint"></div>
+            </div>
+
+            <canvas
+              id="photoCanvas"
+              width="900"
+              height="520"
+              class="photo-canvas"
+              aria-label="Preview foto"
+            ></canvas>
+          </div>
+
+          <div class="photo-status" id="photoStatus"></div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
